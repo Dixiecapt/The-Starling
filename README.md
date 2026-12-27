@@ -1,6 +1,6 @@
 ![The Starling](icon.png)
 
-**Download:** [the latest release](https://github.com/Dixiecapt/The-Starling/releases/latest). Take `TheStarling-0.18.4-thunderstore.zip` for a mod manager, or `TheStarling-0.18.4.zip` to install by hand. The illustrated manual is there too, and inside both zips.
+**Download:** [the latest release](https://github.com/Dixiecapt/The-Starling/releases/latest). Take `TheStarling-0.18.5-thunderstore.zip` for a mod manager, or `TheStarling-0.18.5.zip` to install by hand. The illustrated manual is there too, and inside both zips.
 
 # The Starling
 
@@ -8,14 +8,16 @@
 
 **A small, fast dispatch cutter for Sailwind.** Light, weatherly and built for speed: mail, papers, passengers and small cargo, quickly. She has her own model, inside and out, and more than fifty lines of choices in the shipyard. She can be a cutter with one mast or a two-masted brig.
 
-*Version 0.18.4 (beta). Please report any bugs to Dixiecapt with your BepInEx log (`BepInEx\LogOutput.log`).*
+*Version 0.18.5 (beta). Please report any bugs to Dixiecapt with your BepInEx log (`BepInEx\LogOutput.log`).*
 
 ## What you need
 - **BepInEx 5**
 - **Dinghies** by Pr0SkyNesis (1.0.11 or newer). She does not load without it: her working rig is copied from its cutter when the game starts.
 - **Shipyard Expansion** by NANDbrew (0.13.1): very much advised. The game's own shipyard shows only 8 lines a page. Without Shipyard Expansion the rest of her choices are left out, the mast reinforcements among them.
 
-Works with, not needed: **Tamarack Island & Dalkey Reef** (her home port), **AutoSails**, **Topsail Yards**, **Towable Boats** (her four dock cleats), **Dangerous Waters** (guns for her ports), **Water Push Restored**, **Hand Over Hand** (its rope coils hang from her racks).
+Works with, not needed: **Tamarack Island & Dalkey Reef** (her home port), **AutoSails**, **Topsail Yards**, **Towable Boats** (her four dock cleats), **Dangerous Waters** (guns for her ports), **Water Push Restored**, **Hand Over Hand** (its rope coils hang from her racks), **Better Drag** by AugSphere (1.4.0 or newer).
+
+**With Better Drag** that mod decides how she floats and how fast she runs, so her own setting *Water drag ahead* does nothing. She is slower in a strong wind and lies deeper with a heavy cargo than without it, as other ships do. If you wrote numbers of your own for her into that mod's `com.AugSphere.BetterDrag.shipdata.json`, take them out: they come before hers.
 
 **ShipShape** by NANDbrew is no longer needed (0.18.0 did need it). With it you also see the wear on the outside of her hull.
 
