@@ -1,6 +1,6 @@
 ![The Starling](icon.png)
 
-**Download:** [the latest release](https://github.com/Dixiecapt/The-Starling/releases/latest). Take `TheStarling-0.18.5-thunderstore.zip` for a mod manager, or `TheStarling-0.18.5.zip` to install by hand. The illustrated manual is there too, and inside both zips.
+**Download:** [the latest release](https://github.com/Dixiecapt/The-Starling/releases/latest). Take `TheStarling-0.18.7-thunderstore.zip` for a mod manager, or `TheStarling-0.18.7.zip` to install by hand. The illustrated manual is there too, and inside both zips.
 
 # The Starling
 
@@ -8,7 +8,7 @@
 
 **A small, fast dispatch cutter for Sailwind.** Light, weatherly and built for speed: mail, papers, passengers and small cargo, quickly. She has her own model, inside and out, and more than fifty lines of choices in the shipyard. She can be a cutter with one mast or a two-masted brig.
 
-*Version 0.18.5 (beta). Please report any bugs to Dixiecapt with your BepInEx log (`BepInEx\LogOutput.log`).*
+*Version 0.18.7 (beta). Please report any bugs to Dixiecapt with your BepInEx log (`BepInEx\LogOutput.log`).*
 
 ## What you need
 - **BepInEx 5**
